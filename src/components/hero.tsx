@@ -69,37 +69,38 @@ export default function Hero() {
             {/* <motion.p {...fade(0.2)} className="eyebrow mb-8 leading-relaxed">
 Creative & Digital Design · Founded by Bhavya          </motion.p> */}
 
-            <h1 className="font-serif text-[clamp(1.8rem,6vw,6.5rem)] font-light leading-[0.95] tracking-[-0.025em] text-ivory">
-              <LineReveal
-                inView={false}
-                delay={0.35}
-                lines={[
-                  "Design",
-                  <span key="b" className="gold-text pr-[0.12em] font-normal italic">
-                    Beyond
-                  </span>,
-                  "Ordinary.",
-                ]}
-              />
-            </h1>
+            <h1 className="whitespace-nowrap font-serif text-[clamp(1rem,4.5vw,6.5rem)] font-light leading-[0.95] tracking-[-0.025em] text-ivory lg:text-[clamp(1.8rem,6vw,6.5rem)]">
+  <LineReveal
+    inView={false}
+    delay={0.35}
+    lines={[
+      <>
+        Design{" "}
+        <span className="gold-text pr-[0.12em] font-normal italic">
+          Beyond
+        </span>{" "}
+        Ordinary.
+      </>,
+    ]}
+  />
+</h1>
 
             <motion.p {...fade(0.9)} className="mt-4 max-w-[27rem] text-[0.68rem] leading-[1.6] text-stone sm:mt-7 sm:text-[0.85rem] sm:leading-[1.8]">
               I’m Bhavya Reddy, a multidisciplinary creative designer building distinctive brand identities, meaningful
               visuals and thoughtful digital experiences.
             </motion.p>
 
-            <motion.div {...fade(1.05)} className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-3 sm:mt-8 sm:gap-x-7 sm:gap-y-4">
+            <motion.div {...fade(1.05)}className="mt-5 flex flex-nowrap items-center gap-3 sm:mt-8 sm:gap-x-7 sm:gap-y-4">
               <a
                 href="#work"
-                className="group inline-flex items-center gap-1.5 rounded-full bg-gold px-3 py-3 text-[0.55rem] font-medium uppercase tracking-[0.12em] text-obsidian transition-all duration-500 hover:bg-ivory sm:gap-3 sm:px-8 sm:py-4 sm:text-[0.72rem] sm:tracking-[0.24em]"
+                className="group inline-flex shrink-0 items-center gap-1 rounded-full bg-gold px-2.5 py-3 text-[0.5rem] font-medium uppercase tracking-[0.08em] text-obsidian transition-all duration-500 hover:bg-ivory sm:gap-3 sm:px-8 sm:py-4 sm:text-[0.72rem] sm:tracking-[0.24em]"
               >
                 Explore My Work
                 <ArrowDownRight size={16} className="transition-transform duration-500 group-hover:translate-x-0.5 group-hover:translate-y-0.5" />
               </a>
               <a
                 href="#about"
-                className="group relative text-[0.72rem] uppercase tracking-[0.24em] text-ivory"
-              >
+className="group relative shrink-0 whitespace-nowrap text-[0.58rem] uppercase tracking-[0.12em] text-ivory sm:text-[0.72rem] sm:tracking-[0.24em]"              >
                 Discover YORA
                 <span className="absolute -bottom-2 left-0 h-px w-full origin-left bg-gold/60 transition-transform duration-500 group-hover:scale-x-50" />
               </a>
@@ -110,7 +111,7 @@ Creative & Digital Design · Founded by Bhavya          </motion.p> */}
               animate={{ opacity: 1, y: 0, rotateX: 0, scale: 1 }}
               transition={{ duration: 1.2, delay: 1.3, ease: EASE }}
               style={{ perspective: 1000 }}
-              className="absolute bottom-5 left-1/2 z-20 w-max max-w-[94%] -translate-x-1/2 sm:bottom-10"
+              className="relative left-1/2 z-20 mt-8 w-max max-w-[94%] -translate-x-1/2 sm:mt-10 lg:absolute lg:bottom-10 lg:mt-0"
             >
               <div className="flex items-center justify-center gap-3 rounded-2xl border border-gold/30 bg-[#17120f]/80 px-3 py-3 shadow-[0_15px_50px_rgba(197,167,123,0.15)] backdrop-blur-xl sm:gap-10 sm:px-10 sm:py-5">
 
