@@ -69,20 +69,19 @@ export default function Hero() {
             {/* <motion.p {...fade(0.2)} className="eyebrow mb-8 leading-relaxed">
 Creative & Digital Design · Founded by Bhavya          </motion.p> */}
 
-            <h1 className="whitespace-nowrap font-serif text-[clamp(1rem,4.5vw,6.5rem)] font-light leading-[0.95] tracking-[-0.025em] text-ivory lg:text-[clamp(1.8rem,6vw,6.5rem)]">
-              <LineReveal
-                inView={false}
-                delay={0.35}
-                lines={[
-                  <>
-                    Design{" "}
-                    <span className="gold-text pr-[0.12em] font-normal italic">
-                      Beyond
-                    </span>{" "}
-                    Ordinary.
-                  </>,
-                ]}
-              />
+            <h1 className="whitespace-nowrap font-serif text-[clamp(1rem,4.5vw,6.5rem)] font-light leading-[0.95] tracking-[-0.025em] text-ivory lg:text-[clamp(1.8rem,6vw,6.5rem)]">              <LineReveal
+              inView={false}
+              delay={0.35}
+              lines={[
+                <>
+                  Design{" "}
+                  <span className="gold-text pr-[0.12em] font-normal italic">
+                    Beyond
+                  </span>{" "}
+                  Ordinary.
+                </>,
+              ]}
+            />
             </h1>
 
             <motion.p {...fade(0.9)} className="mt-4 max-w-[27rem] text-[0.68rem] leading-[1.6] text-stone sm:mt-7 sm:text-[0.85rem] sm:leading-[1.8]">
