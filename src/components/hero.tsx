@@ -111,9 +111,9 @@ className="group relative shrink-0 whitespace-nowrap text-[0.58rem] uppercase tr
               animate={{ opacity: 1, y: 0, rotateX: 0, scale: 1 }}
               transition={{ duration: 1.2, delay: 1.3, ease: EASE }}
               style={{ perspective: 1000 }}
-              className="relative left-1/2 z-20 mt-8 w-max max-w-[94%] -translate-x-1/2 sm:mt-10 lg:absolute lg:bottom-10 lg:mt-0"
+              className="relative z-20 mt-8 w-full max-w-[520px] self-center sm:mt-10 lg:absolute lg:bottom-10 lg:left-1/2 lg:mt-0 lg:w-max lg:max-w-[94%] lg:-translate-x-1/2"
             >
-              <div className="flex items-center justify-center gap-3 rounded-2xl border border-gold/30 bg-[#17120f]/80 px-3 py-3 shadow-[0_15px_50px_rgba(197,167,123,0.15)] backdrop-blur-xl sm:gap-10 sm:px-10 sm:py-5">
+              <div className="flex w-full items-center justify-between gap-1 rounded-2xl border border-gold/30 bg-[#17120f]/80 px-2 py-3 shadow-[0_15px_50px_rgba(197,167,123,0.15)] backdrop-blur-xl sm:justify-center sm:gap-10 sm:px-10 sm:py-5">
 
                 <motion.div
                   whileHover={{ scale: 1.2, y: -5, rotateY: 8 }}
