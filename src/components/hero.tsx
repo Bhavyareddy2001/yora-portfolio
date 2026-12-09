@@ -18,7 +18,7 @@ const fade = (delay: number) => ({
 
 export default function Hero() {
   return (
-    <section id="top" className="relative isolate min-h-[900px] overflow-hidden sm:min-h-screen">
+    <section id="top" className="relative isolate min-h-0 overflow-hidden sm:min-h-screen">
       {/* Studio wall — static, so the 3D objects animate against a stable backdrop */}
       <div className="absolute inset-0 -z-20 bg-[#0b0908]" />
       <div
@@ -64,33 +64,33 @@ export default function Hero() {
 
       {/* Copy */}
       <div className="relative z-10 lg:min-h-screen">
-        <div className="relative z-10 mx-auto flex min-h-[900px] w-full max-w-[1500px] flex-col justify-start px-5 pb-32 pt-[480px] sm:px-8 md:px-12 lg:min-h-screen lg:justify-center lg:pb-0 lg:pt-28">
+        <div className="relative z-10 mx-auto flex min-h-0 w-full max-w-[1500px] flex-col justify-start px-5 pb-6 pt-[480px] sm:px-8 md:px-12 lg:min-h-screen lg:justify-center lg:pb-0 lg:pt-28">
           <div className="max-w-[600px]">
             {/* <motion.p {...fade(0.2)} className="eyebrow mb-8 leading-relaxed">
 Creative & Digital Design · Founded by Bhavya          </motion.p> */}
 
             <h1 className="whitespace-nowrap font-serif text-[clamp(1rem,4.5vw,6.5rem)] font-light leading-[0.95] tracking-[-0.025em] text-ivory lg:text-[clamp(1.8rem,6vw,6.5rem)]">
-  <LineReveal
-    inView={false}
-    delay={0.35}
-    lines={[
-      <>
-        Design{" "}
-        <span className="gold-text pr-[0.12em] font-normal italic">
-          Beyond
-        </span>{" "}
-        Ordinary.
-      </>,
-    ]}
-  />
-</h1>
+              <LineReveal
+                inView={false}
+                delay={0.35}
+                lines={[
+                  <>
+                    Design{" "}
+                    <span className="gold-text pr-[0.12em] font-normal italic">
+                      Beyond
+                    </span>{" "}
+                    Ordinary.
+                  </>,
+                ]}
+              />
+            </h1>
 
             <motion.p {...fade(0.9)} className="mt-4 max-w-[27rem] text-[0.68rem] leading-[1.6] text-stone sm:mt-7 sm:text-[0.85rem] sm:leading-[1.8]">
               I’m Bhavya Reddy, a multidisciplinary creative designer building distinctive brand identities, meaningful
               visuals and thoughtful digital experiences.
             </motion.p>
 
-            <motion.div {...fade(1.05)}className="mt-5 flex flex-nowrap items-center gap-3 sm:mt-8 sm:gap-x-7 sm:gap-y-4">
+            <motion.div {...fade(1.05)} className="mt-5 flex flex-nowrap items-center gap-3 sm:mt-8 sm:gap-x-7 sm:gap-y-4">
               <a
                 href="#work"
                 className="group inline-flex shrink-0 items-center gap-1 rounded-full bg-gold px-2.5 py-3 text-[0.5rem] font-medium uppercase tracking-[0.08em] text-obsidian transition-all duration-500 hover:bg-ivory sm:gap-3 sm:px-8 sm:py-4 sm:text-[0.72rem] sm:tracking-[0.24em]"
@@ -100,7 +100,7 @@ Creative & Digital Design · Founded by Bhavya          </motion.p> */}
               </a>
               <a
                 href="#about"
-className="group relative shrink-0 whitespace-nowrap text-[0.58rem] uppercase tracking-[0.12em] text-ivory sm:text-[0.72rem] sm:tracking-[0.24em]"              >
+                className="group relative shrink-0 whitespace-nowrap text-[0.58rem] uppercase tracking-[0.12em] text-ivory sm:text-[0.72rem] sm:tracking-[0.24em]"              >
                 Discover YORA
                 <span className="absolute -bottom-2 left-0 h-px w-full origin-left bg-gold/60 transition-transform duration-500 group-hover:scale-x-50" />
               </a>
@@ -111,7 +111,7 @@ className="group relative shrink-0 whitespace-nowrap text-[0.58rem] uppercase tr
               animate={{ opacity: 1, y: 0, rotateX: 0, scale: 1 }}
               transition={{ duration: 1.2, delay: 1.3, ease: EASE }}
               style={{ perspective: 1000 }}
-              className="relative z-20 mt-8 w-full max-w-[520px] self-center sm:mt-10 lg:absolute lg:bottom-10 lg:left-1/2 lg:mt-0 lg:w-max lg:max-w-[94%] lg:-translate-x-1/2"
+              className="relative z-20 mt-5 w-full max-w-[520px] self-center sm:mt-10 lg:absolute lg:bottom-10 lg:left-1/2 lg:mt-0 lg:w-max lg:max-w-[94%] lg:-translate-x-1/2"
             >
               <div className="flex w-full items-center justify-between gap-1 rounded-2xl border border-gold/30 bg-[#17120f]/80 px-2 py-3 shadow-[0_15px_50px_rgba(197,167,123,0.15)] backdrop-blur-xl sm:justify-center sm:gap-10 sm:px-10 sm:py-5">
 
@@ -121,7 +121,7 @@ className="group relative shrink-0 whitespace-nowrap text-[0.58rem] uppercase tr
                   className="flex min-w-0 cursor-pointer flex-col items-center gap-1.5 text-gold sm:gap-2"
                 >
                   <Fingerprint size={18}
-className="sm:!h-[22px] sm:!w-[22px]" strokeWidth={1.4} />
+                    className="sm:!h-[22px] sm:!w-[22px]" strokeWidth={1.4} />
                   <span className="whitespace-nowrap text-[0.48rem] uppercase tracking-[0.08em] sm:text-[0.68rem] sm:tracking-[0.2em]">
                     Brand Identity
                   </span>
@@ -135,7 +135,7 @@ className="sm:!h-[22px] sm:!w-[22px]" strokeWidth={1.4} />
                   className="flex min-w-0 cursor-pointer flex-col items-center gap-1.5 text-gold sm:gap-2"
                 >
                   <Palette size={18}
-className="sm:!h-[22px] sm:!w-[22px]" strokeWidth={1.4} />
+                    className="sm:!h-[22px] sm:!w-[22px]" strokeWidth={1.4} />
                   <span className="whitespace-nowrap text-[0.48rem] uppercase tracking-[0.08em] sm:text-[0.68rem] sm:tracking-[0.2em]">
                     Graphic Design
                   </span>
@@ -149,7 +149,7 @@ className="sm:!h-[22px] sm:!w-[22px]" strokeWidth={1.4} />
                   className="flex min-w-0 cursor-pointer flex-col items-center gap-1.5 text-gold sm:gap-2"
                 >
                   <PanelsTopLeft size={18}
-className="sm:!h-[22px] sm:!w-[22px]" strokeWidth={1.4} />
+                    className="sm:!h-[22px] sm:!w-[22px]" strokeWidth={1.4} />
                   <span className="whitespace-nowrap text-[0.48rem] uppercase tracking-[0.08em] sm:text-[0.68rem] sm:tracking-[0.2em]">
                     UI/UX Design
                   </span>
