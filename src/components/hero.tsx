@@ -50,7 +50,7 @@ export default function Hero() {
       <div className="pointer-events-none absolute inset-x-0 top-0 z-[5] h-36 bg-gradient-to-b from-obsidian/90 to-transparent" />
 
       {/* 3D scene */}
-      <div className="absolute inset-0 z-0 h-full w-full lg:inset-y-0 lg:right-0 lg:left-auto lg:h-auto lg:w-[60%] lg:[mask-image:linear-gradient(90deg,transparent_0%,black_24%)]">
+      <div className="absolute inset-x-0 top-0 z-0 h-[460px] w-full lg:inset-y-0 lg:right-0 lg:left-auto lg:h-auto lg:w-[60%] lg:[mask-image:linear-gradient(90deg,transparent_0%,black_24%)]">
         <motion.div
           className="absolute inset-0"
           initial={{ opacity: 0, scale: 1.04 }}
@@ -64,7 +64,7 @@ export default function Hero() {
 
       {/* Copy */}
       <div className="relative z-10 lg:min-h-screen">
-        <div className="relative z-10 mx-auto flex min-h-[900px] w-full max-w-[1500px] flex-col justify-center px-5 pb-32 pt-28 sm:min-h-screen sm:px-8 md:px-12 lg:pb-0 lg:pt-28">
+        <div className="relative z-10 mx-auto flex min-h-[900px] w-full max-w-[1500px] flex-col justify-start px-5 pb-32 pt-[480px] sm:px-8 md:px-12 lg:min-h-screen lg:justify-center lg:pb-0 lg:pt-28">
           <div className="max-w-[600px]">
             {/* <motion.p {...fade(0.2)} className="eyebrow mb-8 leading-relaxed">
 Creative & Digital Design · Founded by Bhavya          </motion.p> */}
