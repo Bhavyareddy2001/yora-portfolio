@@ -50,7 +50,7 @@ export default function Hero() {
       <div className="pointer-events-none absolute inset-x-0 top-0 z-[5] h-36 bg-gradient-to-b from-obsidian/90 to-transparent" />
 
       {/* 3D scene */}
-      <div className="absolute inset-y-0 left-0 z-0 h-full w-[42%] lg:inset-y-0 lg:right-0 lg:left-auto lg:h-auto lg:w-[60%] lg:[mask-image:linear-gradient(90deg,transparent_0%,black_24%)]">
+      <div className="absolute inset-0 z-0 h-full w-full lg:inset-y-0 lg:right-0 lg:left-auto lg:h-auto lg:w-[60%] lg:[mask-image:linear-gradient(90deg,transparent_0%,black_24%)]">
         <motion.div
           className="absolute inset-0"
           initial={{ opacity: 0, scale: 1.04 }}
@@ -64,7 +64,7 @@ export default function Hero() {
 
       {/* Copy */}
       <div className="relative z-10 lg:min-h-screen">
-        <div className="ml-auto mr-0 flex min-h-screen w-[58%] max-w-[1500px] flex-col justify-center px-3 pb-12 pt-24 md:px-12 lg:mx-auto lg:min-h-screen lg:w-full lg:pb-0 lg:pt-28">
+        <div className="relative z-10 mx-auto flex min-h-screen w-full max-w-[1500px] flex-col justify-center px-5 pb-32 pt-28 sm:px-8 md:px-12 lg:pb-0 lg:pt-28">
           <div className="max-w-[600px]">
             {/* <motion.p {...fade(0.2)} className="eyebrow mb-8 leading-relaxed">
 Creative & Digital Design · Founded by Bhavya          </motion.p> */}
@@ -112,15 +112,16 @@ Creative & Digital Design · Founded by Bhavya          </motion.p> */}
               style={{ perspective: 1000 }}
               className="absolute bottom-10 left-1/2 z-20 w-max max-w-[94%] -translate-x-1/2"
             >
-              <div className="flex items-center justify-center gap-5 rounded-2xl border border-gold/30 bg-[#17120f]/80 px-6 py-4 shadow-[0_15px_50px_rgba(197,167,123,0.15)] backdrop-blur-xl sm:gap-10 sm:px-10 sm:py-5">
+              <div className="flex items-center justify-center gap-3 rounded-2xl border border-gold/30 bg-[#17120f]/80 px-3 py-3 shadow-[0_15px_50px_rgba(197,167,123,0.15)] backdrop-blur-xl sm:gap-10 sm:px-10 sm:py-5">
 
                 <motion.div
                   whileHover={{ scale: 1.2, y: -5, rotateY: 8 }}
                   transition={{ type: "spring", stiffness: 300, damping: 15 }}
-                  className="flex cursor-pointer flex-col items-center gap-2 text-gold"
+                  className="flex min-w-0 cursor-pointer flex-col items-center gap-1.5 text-gold sm:gap-2"
                 >
-                  <Fingerprint size={22} strokeWidth={1.4} />
-                  <span className="text-[0.55rem] uppercase tracking-[0.16em] sm:text-[0.68rem] sm:tracking-[0.2em]">
+                  <Fingerprint size={18}
+className="sm:!h-[22px] sm:!w-[22px]" strokeWidth={1.4} />
+                  <span className="whitespace-nowrap text-[0.48rem] uppercase tracking-[0.08em] sm:text-[0.68rem] sm:tracking-[0.2em]">
                     Brand Identity
                   </span>
                 </motion.div>
@@ -130,10 +131,11 @@ Creative & Digital Design · Founded by Bhavya          </motion.p> */}
                 <motion.div
                   whileHover={{ scale: 1.2, y: -5, rotateY: 8 }}
                   transition={{ type: "spring", stiffness: 300, damping: 15 }}
-                  className="flex cursor-pointer flex-col items-center gap-2 text-gold"
+                  className="flex min-w-0 cursor-pointer flex-col items-center gap-1.5 text-gold sm:gap-2"
                 >
-                  <Palette size={22} strokeWidth={1.4} />
-                  <span className="text-[0.55rem] uppercase tracking-[0.16em] sm:text-[0.68rem] sm:tracking-[0.2em]">
+                  <Palette size={18}
+className="sm:!h-[22px] sm:!w-[22px]" strokeWidth={1.4} />
+                  <span className="whitespace-nowrap text-[0.48rem] uppercase tracking-[0.08em] sm:text-[0.68rem] sm:tracking-[0.2em]">
                     Graphic Design
                   </span>
                 </motion.div>
@@ -143,10 +145,11 @@ Creative & Digital Design · Founded by Bhavya          </motion.p> */}
                 <motion.div
                   whileHover={{ scale: 1.2, y: -5, rotateY: 8 }}
                   transition={{ type: "spring", stiffness: 300, damping: 15 }}
-                  className="flex cursor-pointer flex-col items-center gap-2 text-gold"
+                  className="flex min-w-0 cursor-pointer flex-col items-center gap-1.5 text-gold sm:gap-2"
                 >
-                  <PanelsTopLeft size={22} strokeWidth={1.4} />
-                  <span className="text-[0.55rem] uppercase tracking-[0.16em] sm:text-[0.68rem] sm:tracking-[0.2em]">
+                  <PanelsTopLeft size={18}
+className="sm:!h-[22px] sm:!w-[22px]" strokeWidth={1.4} />
+                  <span className="whitespace-nowrap text-[0.48rem] uppercase tracking-[0.08em] sm:text-[0.68rem] sm:tracking-[0.2em]">
                     UI/UX Design
                   </span>
                 </motion.div>

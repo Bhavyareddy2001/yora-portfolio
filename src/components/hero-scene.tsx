@@ -86,7 +86,12 @@ export default function HeroScene() {
         <Canvas
           dpr={[1, 1.25]}
           frameloop={visible && !reduced ? "always" : "demand"}
-          camera={{ position: [0, 0.35, mobile ? 10 : 8.6], fov: 34, near: 0.1, far: 50 }}
+          camera={{
+  position: [0, 0.35, mobile ? 12 : 8.6],
+  fov: mobile ? 42 : 34,
+  near: 0.1,
+  far: 50,
+}}
           gl={{ antialias: false, alpha: true, powerPreference: "high-performance" }}
           onCreated={({ camera }) => camera.lookAt(0, mobile ? 0.05 : -0.5, 0)}
         >
