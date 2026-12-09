@@ -18,7 +18,7 @@ const fade = (delay: number) => ({
 
 export default function Hero() {
   return (
-    <section id="top" className="relative isolate min-h-screen overflow-hidden">
+    <section id="top" className="relative isolate min-h-[900px] overflow-hidden sm:min-h-screen">
       {/* Studio wall — static, so the 3D objects animate against a stable backdrop */}
       <div className="absolute inset-0 -z-20 bg-[#0b0908]" />
       <div
@@ -64,7 +64,7 @@ export default function Hero() {
 
       {/* Copy */}
       <div className="relative z-10 lg:min-h-screen">
-        <div className="relative z-10 mx-auto flex min-h-screen w-full max-w-[1500px] flex-col justify-center px-5 pb-32 pt-28 sm:px-8 md:px-12 lg:pb-0 lg:pt-28">
+        <div className="relative z-10 mx-auto flex min-h-[900px] w-full max-w-[1500px] flex-col justify-center px-5 pb-32 pt-28 sm:min-h-screen sm:px-8 md:px-12 lg:pb-0 lg:pt-28">
           <div className="max-w-[600px]">
             {/* <motion.p {...fade(0.2)} className="eyebrow mb-8 leading-relaxed">
 Creative & Digital Design · Founded by Bhavya          </motion.p> */}
@@ -110,7 +110,7 @@ Creative & Digital Design · Founded by Bhavya          </motion.p> */}
               animate={{ opacity: 1, y: 0, rotateX: 0, scale: 1 }}
               transition={{ duration: 1.2, delay: 1.3, ease: EASE }}
               style={{ perspective: 1000 }}
-              className="absolute bottom-10 left-1/2 z-20 w-max max-w-[94%] -translate-x-1/2"
+              className="absolute bottom-5 left-1/2 z-20 w-max max-w-[94%] -translate-x-1/2 sm:bottom-10"
             >
               <div className="flex items-center justify-center gap-3 rounded-2xl border border-gold/30 bg-[#17120f]/80 px-3 py-3 shadow-[0_15px_50px_rgba(197,167,123,0.15)] backdrop-blur-xl sm:gap-10 sm:px-10 sm:py-5">
 
