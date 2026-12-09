@@ -55,7 +55,7 @@ export default function About() {
               <span className="h-px w-16 bg-gold/60" />
               <div>
                 <p className="font-serif text-2xl italic text-ivory">Bhavya Reddy</p>
-                <p className="mt-1 text-[0.62rem] uppercase tracking-[0.3em] text-gold">Founder &amp; Creative Director</p>
+                {/* <p className="mt-1 text-[0.62rem] uppercase tracking-[0.3em] text-gold">Founder &amp; Creative Director</p> */}
               </div>
             </div>
           </Reveal>

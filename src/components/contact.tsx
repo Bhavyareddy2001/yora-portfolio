@@ -37,7 +37,7 @@ export default function Contact() {
         {/* <div className="mt-16">
           <ContactForm />
         </div> */}
-        <div className="mt-16 grid gap-14 md:mt-20 md:grid-cols-12 md:items-center">
+        <div className="grid items-center gap-12 md:grid-cols-12">
           <Reveal className="md:col-span-7" delay={0.1}>
             <div className="flex flex-wrap items-center gap-6">
               <a

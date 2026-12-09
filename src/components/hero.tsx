@@ -1,7 +1,12 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowDownRight } from "lucide-react";
+import {
+  ArrowDownRight,
+  Fingerprint,
+  Palette,
+  PanelsTopLeft,
+} from "lucide-react";
 import HeroSceneLoader from "./hero-scene-loader";
 import { EASE, LineReveal } from "./reveal";
 
@@ -45,7 +50,7 @@ export default function Hero() {
       <div className="pointer-events-none absolute inset-x-0 top-0 z-[5] h-36 bg-gradient-to-b from-obsidian/90 to-transparent" />
 
       {/* 3D scene */}
-      <div className="relative z-0 h-[52vh] min-h-[380px] w-full lg:absolute lg:inset-y-0 lg:right-0 lg:h-auto lg:w-[60%] lg:[mask-image:linear-gradient(90deg,transparent_0%,black_24%)]">
+      <div className="absolute inset-y-0 left-0 z-0 h-full w-[42%] lg:inset-y-0 lg:right-0 lg:left-auto lg:h-auto lg:w-[60%] lg:[mask-image:linear-gradient(90deg,transparent_0%,black_24%)]">
         <motion.div
           className="absolute inset-0"
           initial={{ opacity: 0, scale: 1.04 }}
@@ -59,52 +64,97 @@ export default function Hero() {
 
       {/* Copy */}
       <div className="relative z-10 lg:min-h-screen">
-<div className="mx-auto flex min-h-[90vh] max-w-[1500px] flex-col justify-center px-6 pb-16 pt-28 md:px-12 lg:min-h-screen lg:pb-0 lg:pt-28">         
-  <div className="max-w-[600px]">
-          {/* <motion.p {...fade(0.2)} className="eyebrow mb-8 leading-relaxed">
+        <div className="ml-auto mr-0 flex min-h-screen w-[58%] max-w-[1500px] flex-col justify-center px-3 pb-12 pt-24 md:px-12 lg:mx-auto lg:min-h-screen lg:w-full lg:pb-0 lg:pt-28">
+          <div className="max-w-[600px]">
+            {/* <motion.p {...fade(0.2)} className="eyebrow mb-8 leading-relaxed">
 Creative & Digital Design · Founded by Bhavya          </motion.p> */}
 
-          <h1 className="font-serif text-[clamp(3rem,6.5vw,6.5rem)] font-light leading-[0.95] tracking-[-0.025em] text-ivory">
-            <LineReveal
-              inView={false}
-              delay={0.35}
-              lines={[
-                "Design",
-                <span key="b" className="gold-text pr-[0.12em] font-normal italic">
-                  Beyond
-                </span>,
-                "Ordinary.",
-              ]}
-            />
-          </h1>
+            <h1 className="font-serif text-[clamp(1.8rem,6vw,6.5rem)] font-light leading-[0.95] tracking-[-0.025em] text-ivory">
+              <LineReveal
+                inView={false}
+                delay={0.35}
+                lines={[
+                  "Design",
+                  <span key="b" className="gold-text pr-[0.12em] font-normal italic">
+                    Beyond
+                  </span>,
+                  "Ordinary.",
+                ]}
+              />
+            </h1>
 
-          <motion.p {...fade(0.9)} className="mt-7 max-w-[27rem] text-[0.85rem] leading-[1.8] text-stone">
-            I’m Bhavya Reddy, a multidisciplinary creative designer building distinctive brand identities, meaningful
-            visuals and thoughtful digital experiences.
-          </motion.p>
+            <motion.p {...fade(0.9)} className="mt-4 max-w-[27rem] text-[0.68rem] leading-[1.6] text-stone sm:mt-7 sm:text-[0.85rem] sm:leading-[1.8]">
+              I’m Bhavya Reddy, a multidisciplinary creative designer building distinctive brand identities, meaningful
+              visuals and thoughtful digital experiences.
+            </motion.p>
 
-          <motion.div {...fade(1.05)} className="mt-8 flex flex-wrap items-center gap-x-7 gap-y-4">
-            <a
-              href="#work"
-              className="group inline-flex items-center gap-3 rounded-full bg-gold px-8 py-4 text-[0.72rem] font-medium uppercase tracking-[0.24em] text-obsidian transition-all duration-500 hover:bg-ivory"
+            <motion.div {...fade(1.05)} className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-3 sm:mt-8 sm:gap-x-7 sm:gap-y-4">
+              <a
+                href="#work"
+                className="group inline-flex items-center gap-1.5 rounded-full bg-gold px-3 py-3 text-[0.55rem] font-medium uppercase tracking-[0.12em] text-obsidian transition-all duration-500 hover:bg-ivory sm:gap-3 sm:px-8 sm:py-4 sm:text-[0.72rem] sm:tracking-[0.24em]"
+              >
+                Explore My Work
+                <ArrowDownRight size={16} className="transition-transform duration-500 group-hover:translate-x-0.5 group-hover:translate-y-0.5" />
+              </a>
+              <a
+                href="#about"
+                className="group relative text-[0.72rem] uppercase tracking-[0.24em] text-ivory"
+              >
+                Discover YORA
+                <span className="absolute -bottom-2 left-0 h-px w-full origin-left bg-gold/60 transition-transform duration-500 group-hover:scale-x-50" />
+              </a>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, y: 40, rotateX: 25, scale: 0.85 }}
+              animate={{ opacity: 1, y: 0, rotateX: 0, scale: 1 }}
+              transition={{ duration: 1.2, delay: 1.3, ease: EASE }}
+              style={{ perspective: 1000 }}
+              className="absolute bottom-10 left-1/2 z-20 w-max max-w-[94%] -translate-x-1/2"
             >
-              Explore My Work
-              <ArrowDownRight size={16} className="transition-transform duration-500 group-hover:translate-x-0.5 group-hover:translate-y-0.5" />
-            </a>
-            <a
-              href="#about"
-              className="group relative text-[0.72rem] uppercase tracking-[0.24em] text-ivory"
-            >
-              Discover YORA
-              <span className="absolute -bottom-2 left-0 h-px w-full origin-left bg-gold/60 transition-transform duration-500 group-hover:scale-x-50" />
-            </a>
-          </motion.div>
+              <div className="flex items-center justify-center gap-5 rounded-2xl border border-gold/30 bg-[#17120f]/80 px-6 py-4 shadow-[0_15px_50px_rgba(197,167,123,0.15)] backdrop-blur-xl sm:gap-10 sm:px-10 sm:py-5">
 
-          <motion.p {...fade(1.25)} className="mt-14 text-[0.64rem] uppercase tracking-[0.3em] text-stone/80">
-            Brand Identity · Graphic Design · UI/UX Design
-          </motion.p>
-          
-        </div>
+                <motion.div
+                  whileHover={{ scale: 1.2, y: -5, rotateY: 8 }}
+                  transition={{ type: "spring", stiffness: 300, damping: 15 }}
+                  className="flex cursor-pointer flex-col items-center gap-2 text-gold"
+                >
+                  <Fingerprint size={22} strokeWidth={1.4} />
+                  <span className="text-[0.55rem] uppercase tracking-[0.16em] sm:text-[0.68rem] sm:tracking-[0.2em]">
+                    Brand Identity
+                  </span>
+                </motion.div>
+
+                <div className="h-9 w-px bg-gold/30" />
+
+                <motion.div
+                  whileHover={{ scale: 1.2, y: -5, rotateY: 8 }}
+                  transition={{ type: "spring", stiffness: 300, damping: 15 }}
+                  className="flex cursor-pointer flex-col items-center gap-2 text-gold"
+                >
+                  <Palette size={22} strokeWidth={1.4} />
+                  <span className="text-[0.55rem] uppercase tracking-[0.16em] sm:text-[0.68rem] sm:tracking-[0.2em]">
+                    Graphic Design
+                  </span>
+                </motion.div>
+
+                <div className="h-9 w-px bg-gold/30" />
+
+                <motion.div
+                  whileHover={{ scale: 1.2, y: -5, rotateY: 8 }}
+                  transition={{ type: "spring", stiffness: 300, damping: 15 }}
+                  className="flex cursor-pointer flex-col items-center gap-2 text-gold"
+                >
+                  <PanelsTopLeft size={22} strokeWidth={1.4} />
+                  <span className="text-[0.55rem] uppercase tracking-[0.16em] sm:text-[0.68rem] sm:tracking-[0.2em]">
+                    UI/UX Design
+                  </span>
+                </motion.div>
+
+              </div>
+            </motion.div>
+
+          </div>
         </div>
       </div>
     </section>
