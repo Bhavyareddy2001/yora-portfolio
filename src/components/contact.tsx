@@ -101,9 +101,9 @@ export default function Contact() {
         viewport={{ once: true, amount: 0.2 }}
         transition={{ duration: 1.4 }}
         aria-hidden
-        className="relative mt-24 select-none text-center md:mt-32"
+        className="relative mt-16 select-none text-center md:mt-20"
       >
-        <span className="gold-text block translate-y-[0.18em] font-serif text-[clamp(8rem,31vw,30rem)] font-light leading-[0.78] tracking-[0.04em]">
+        <span className="gold-text block translate-y-[0.18em] font-serif text-[clamp(6rem,24vw,22rem)] font-light leading-[0.78] tracking-[0.04em]">
           YORA
         </span>
       </motion.div>

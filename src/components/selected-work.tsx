@@ -721,7 +721,7 @@ export default function SelectedWork() {
   const [activeService, setActiveService] = useState<Service | null>(null);
   const [selectedWork, setSelectedWork] = useState<Work | null>(null);
   return (
-    <section id="work" className="relative px-6 py-32 md:px-12 md:py-44">
+    <section id="work" className="relative px-6 py-24 md:px-12 md:py-28">
       <DesignCursor />
       <div className="mx-auto max-w-[1500px]">
         <div className="flex flex-col justify-between gap-8 md:flex-row md:items-end">
@@ -743,7 +743,7 @@ export default function SelectedWork() {
           </Reveal>
         </div>
 
-        <div className="mt-20 grid grid-cols-1 gap-x-8 gap-y-16 md:mt-28 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-14 grid grid-cols-1 gap-x-8 gap-y-12 md:mt-16 md:grid-cols-2 lg:grid-cols-3">
           {SERVICES.map((service, i) => (
             <motion.button
               key={service.no}

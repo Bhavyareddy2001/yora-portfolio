@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+// @ts-ignore - Next.js handles this global CSS side-effect import.
 import "./globals.css";
 
 export const metadata: Metadata = {

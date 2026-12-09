@@ -44,13 +44,13 @@ function Studio({ still, simple }: { still: boolean; simple: boolean }) {
 
       {!simple && !still && (
         <Sparkles
-  count={12}
-  scale={[6, 4, 2]}
-  size={1.2}
-  speed={0.12}
-  opacity={0.25}
-  color="#C5A77B"
-/>
+          count={12}
+          scale={[6, 4, 2]}
+          size={1.2}
+          speed={0.12}
+          opacity={0.25}
+          color="#C5A77B"
+        />
       )}
     </>
   );
@@ -64,12 +64,12 @@ export default function HeroScene() {
   const mobile = useIsMobile();
 
   useEffect(() => {
-  setReady(true);
+    setReady(true);
 
-  loadTextureFonts().catch((error) => {
-    console.warn("Texture fonts could not be loaded:", error);
-  });
-}, []);
+    loadTextureFonts().catch((error) => {
+      console.warn("Texture fonts could not be loaded:", error);
+    });
+  }, []);
 
   // Pause rendering while the hero is off-screen.
   useEffect(() => {
@@ -84,10 +84,10 @@ export default function HeroScene() {
     <div ref={wrap} className="absolute inset-0" aria-hidden="true">
       {ready && (
         <Canvas
-          dpr={[1, mobile ? 1.5 : 1.8]}
+          dpr={[1, 1.25]}
           frameloop={visible && !reduced ? "always" : "demand"}
           camera={{ position: [0, 0.35, mobile ? 10 : 8.6], fov: 34, near: 0.1, far: 50 }}
-          gl={{ antialias: true, alpha: true, powerPreference: "high-performance" }}
+          gl={{ antialias: false, alpha: true, powerPreference: "high-performance" }}
           onCreated={({ camera }) => camera.lookAt(0, mobile ? 0.05 : -0.5, 0)}
         >
           <Studio still={reduced} simple={mobile} />

@@ -24,7 +24,7 @@ export default function About() {
   const words = STATEMENT.split(" ");
 
   return (
-    <section id="about" className="relative overflow-hidden px-6 py-32 md:px-12 md:py-48">
+    <section id="about" className="relative overflow-hidden px-6 py-24 md:px-12 md:py-28">
       <div className="hairline absolute inset-x-0 top-0" />
       <motion.span
         aria-hidden
@@ -46,11 +46,10 @@ export default function About() {
           })}
         </p>
 
-        <div className="mt-20 grid gap-12 md:mt-28 md:grid-cols-12">
+        <div className="mt-14 grid gap-10 md:mt-16 md:grid-cols-12">
           <Reveal className="md:col-span-5 md:col-start-7" delay={0.1}>
             <p className="text-[1.05rem] leading-[1.85] text-stone">
-              YORA is an independent creative studio founded by Bhavya Reddy. We transform ideas into meaningful visual
-              identities and extraordinary digital experiences.
+              YORA is an independent creative brand founded by Bhavya Reddy. We transform ideas into meaningful visual identities and extraordinary digital experiences.
             </p>
             <div className="mt-10 flex items-center gap-5">
               <span className="h-px w-16 bg-gold/60" />

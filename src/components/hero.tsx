@@ -59,7 +59,7 @@ export default function Hero() {
 
       {/* Copy */}
       <div className="relative z-10 lg:min-h-screen">
-<div className="mx-auto flex min-h-screen max-w-[1500px] flex-col justify-center px-6 pb-16 pt-28 md:px-12 lg:pb-0 lg:pt-28">         
+<div className="mx-auto flex min-h-[90vh] max-w-[1500px] flex-col justify-center px-6 pb-16 pt-28 md:px-12 lg:min-h-screen lg:pb-0 lg:pt-28">         
   <div className="max-w-[600px]">
           {/* <motion.p {...fade(0.2)} className="eyebrow mb-8 leading-relaxed">
 Creative & Digital Design · Founded by Bhavya          </motion.p> */}

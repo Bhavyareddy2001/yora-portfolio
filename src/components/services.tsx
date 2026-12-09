@@ -51,12 +51,12 @@ const SERVICES: { no: string; title: string; text: string; icon: ReactNode; deco
 
 export default function Services() {
   return (
-    <section id="services" className="relative px-6 py-28 md:px-12 md:py-40">
+    <section id="services" className="relative px-6 py-24 md:px-12 md:py-28">
       <div className="hairline absolute inset-x-0 top-0" />
       <div className="mx-auto max-w-[1500px]">
         <SectionHeading eyebrow="02 — What We Create" lines={["Creative thinking.", <em key="e" className="font-normal italic text-gold">Exceptional design.</em>]} />
 
-        <div className="mt-20 grid gap-5 md:grid-cols-2">
+        <div className="mt-14 grid gap-5 md:mt-16 md:grid-cols-2">
           {SERVICES.map((s, i) => (
             <motion.article
               key={s.no}
