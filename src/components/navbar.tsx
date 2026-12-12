@@ -5,6 +5,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import { NAV } from "@/lib/site";
 import { EASE } from "./reveal";
+import Image from "next/image";
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -22,13 +23,19 @@ export default function Navbar() {
       initial={{ y: -30, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 1, ease: EASE, delay: 0.1 }}
-      className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ${
-        scrolled || open ? "bg-obsidian/75 backdrop-blur-xl" : "bg-transparent"
-      }`}
+      className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ${scrolled || open ? "bg-obsidian/75 backdrop-blur-xl" : "bg-transparent"
+        }`}
     >
       <nav className="mx-auto flex h-20 max-w-[1500px] items-center justify-between px-6 md:px-12" aria-label="Primary">
-        <a href="#top" className="font-serif text-2xl font-medium tracking-[0.28em] text-ivory">
-          YORA<span className="text-gold">.</span>
+        <a href="#top" className="flex shrink-0 items-center">
+          <Image
+            src="/images/yora-logo.png"
+            alt="YORA — Design, Create, Inspire"
+            width={220}
+            height={65}
+            priority
+            className="h-auto w-[105px] object-contain sm:w-[135px] lg:w-[160px]"
+          />
         </a>
 
         <ul className="hidden items-center gap-10 md:flex">
