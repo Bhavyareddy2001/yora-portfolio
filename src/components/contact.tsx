@@ -3,11 +3,19 @@
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
 import { ArrowUpRight, Instagram, Linkedin, Mail } from "lucide-react";
+import { Pin } from "lucide-react";
 import { EMAIL, SOCIALS } from "@/lib/site";
 import { Reveal, SectionHeading } from "./reveal";
 import ContactForm from "./contact-form";
+import Image from "next/image";
+import Link from "next/link";
 
-const ICONS = { Instagram, LinkedIn: Linkedin } as const;
+
+const ICONS = {
+  Instagram,
+  LinkedIn: Linkedin,
+  Pinterest: Pin,
+} as const;
 
 function Badge() {
   return (
@@ -31,8 +39,17 @@ export default function Contact() {
     <section id="contact" ref={ref} className="relative overflow-hidden px-6 pb-0 pt-28 md:px-12 md:pt-40">
       <div className="hairline absolute inset-x-0 top-0" />
       <div className="pointer-events-none absolute inset-x-0 bottom-0 h-3/4 bg-[radial-gradient(60%_70%_at_50%_100%,rgba(197,167,123,0.16),transparent_70%)]" />
-
-      <div className="relative mx-auto max-w-[1500px]">
+      {/* Background YORA Logo */}
+      {/* <div className="pointer-events-none absolute inset-0 flex items-center justify-center overflow-hidden">
+        <Image
+          src="/images/logo-header-gold.svg"
+          alt=""
+          width={1200}
+          height={400}
+          className="w-[110%] max-w-[1200px] object-contain opacity-[0.07]"
+        />
+      </div> */}
+      <div className="relative z-10 mx-auto max-w-[1500px]">
         <SectionHeading eyebrow="04 — Start Something Extraordinary" lines={["Have an idea?", <em key="l" className="font-normal italic text-gold">Let’s create it.</em>]} />
         {/* <div className="mt-16">
           <ContactForm />
@@ -60,7 +77,7 @@ export default function Contact() {
                   <>
                     <Icon size={17} strokeWidth={1.4} className="text-gold" />
                     <span className="text-[0.7rem] uppercase tracking-[0.24em]">{s.label}</span>
-                    <span className="text-xs normal-case tracking-normal text-stone/70">{s.url ? "" : "· link coming soon"}</span>
+                    <span className="text-xs normal-case tracking-normal text-stone/70">{s.handle}</span>
                   </>
                 );
                 return (
@@ -103,9 +120,23 @@ export default function Contact() {
         aria-hidden
         className="relative mt-16 select-none text-center md:mt-20"
       >
-        <span className="gold-text block translate-y-[0.18em] font-serif text-[clamp(6rem,24vw,22rem)] font-light leading-[0.78] tracking-[0.04em]">
+        {/* <span className="gold-text block translate-y-[0.18em] font-serif text-[clamp(6rem,24vw,22rem)] font-light leading-[0.78] tracking-[0.04em]">
           YORA
-        </span>
+        </span> */}
+        <div className="flex justify-center">
+
+          <Image
+            src="/images/logo-header-gold.svg"
+            alt="YORA"
+            width={900}
+            height={300}
+            className="h-auto w-[85%] max-w-[900px] object-contain"
+            priority
+          />
+        </div>
+        <div className="flex justify-center">
+
+        </div>
       </motion.div>
     </section>
   );

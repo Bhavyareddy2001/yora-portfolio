@@ -8,15 +8,24 @@ export const NAV = [
 export const EMAIL = "madebyyora@gmail.com";
 
 /** Set `url` to a real profile when available. Until then the UI renders them as non-clickable placeholders. */
-export const SOCIALS: { label: string; handle: string; url: string | null }[] = [
+export const SOCIALS: {
+  label: string;
+  handle: string;
+  url: string | null;
+}[] = [
   {
     label: "Instagram",
-    handle: "@madeby.yora",
+    handle: "",
     url: "https://www.instagram.com/madeby.yora/",
   },
   {
     label: "LinkedIn",
-    handle: "/in/yourprofile",
-    url: null,
+    handle: "",
+    url: "https://www.linkedin.com/company/yora-design/",
+  },
+  {
+    label: "Pinterest",
+    handle: "",
+    url: "https://www.pinterest.com/madebyyora/",
   },
 ];

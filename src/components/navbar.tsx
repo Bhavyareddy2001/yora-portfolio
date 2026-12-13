@@ -29,7 +29,7 @@ export default function Navbar() {
       <nav className="mx-auto flex h-20 max-w-[1500px] items-center justify-between px-6 md:px-12" aria-label="Primary">
         <a href="#top" className="flex shrink-0 items-center">
           <Image
-            src="/images/yora-logo.png"
+            src="/images/logo-header-gold.svg"
             alt="YORA — Design, Create, Inspire"
             width={220}
             height={65}
