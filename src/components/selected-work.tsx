@@ -530,14 +530,14 @@ const SERVICES: Service[] = [
         name: "",
         image: "/projects/Website & UI Design/admin-Client -ADD-contact-Access (1).png",
       },
-      {
-        name: "",
-        image: "/projects/Website & UI Design/admin-Client dashboard (1).png",
-      },
-      {
-        name: "",
-        image: "/projects/Website & UI Design/admin-Client-details-2 (1).png",
-      },
+      // {
+      //   name: "",
+      //   image: "/projects/Website & UI Design/admin-Client dashboard (1).png",
+      // },
+      // {
+      //   name: "",
+      //   image: "/projects/Website & UI Design/admin-Client-details-2 (1).png",
+      // },
       {
         name: "",
         image: "/projects/Website & UI Design/Beige New Product Mockup Now Available Facebook Post (2).jpg",
@@ -546,18 +546,18 @@ const SERVICES: Service[] = [
         name: "",
         image: "/projects/Website & UI Design/BURGER (1).png",
       },
-      {
-        name: "",
-        image: "/projects/Website & UI Design/dashboard-mybooking (1).png",
-      },
-      {
-        name: "",
-        image: "/projects/Website & UI Design/dashboard-password (1).png",
-      },
-      {
-        name: "",
-        image: "/projects/Website & UI Design/dashboard-profile (1).png",
-      },
+      // {
+      //   name: "",
+      //   image: "/projects/Website & UI Design/dashboard-mybooking (1).png",
+      // },
+      // {
+      //   name: "",
+      //   image: "/projects/Website & UI Design/dashboard-password (1).png",
+      // },
+      // {
+      //   name: "",
+      //   image: "/projects/Website & UI Design/dashboard-profile (1).png",
+      // },
       {
         name: "",
         image: "/projects/Website & UI Design/dorpay_website_design_2.png",
@@ -574,10 +574,10 @@ const SERVICES: Service[] = [
         name: "",
         image: "/projects/Website & UI Design/dorpay_website_design.png",
       },
-      {
-        name: "",
-        image: "/projects/Website & UI Design/experts-final (1).png",
-      },
+      // {
+      //   name: "",
+      //   image: "/projects/Website & UI Design/experts-final (1).png",
+      // },
       {
         name: "",
         image: "/projects/Website & UI Design/iPhone 14 Plus - 2 (1).png",
@@ -594,14 +594,14 @@ const SERVICES: Service[] = [
         name: "",
         image: "/projects/Website & UI Design/MENU1 (1).png",
       },
-      {
-        name: "",
-        image: "/projects/Website & UI Design/user-login (1).png",
-      },
-      {
-        name: "",
-        image: "/projects/Website & UI Design/user-sign up (1).png",
-      },
+      // {
+      //   name: "",
+      //   image: "/projects/Website & UI Design/user-login (1).png",
+      // },
+      // {
+      //   name: "",
+      //   image: "/projects/Website & UI Design/user-sign up (1).png",
+      // },
       
       
 
